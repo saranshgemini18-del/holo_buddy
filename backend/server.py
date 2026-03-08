@@ -27,7 +27,7 @@ def send_welcome_email(user_email):
         server.login(SENDER_EMAIL, APP_PASSWORD)
         server.send_message(msg)
 
-@app.route('/join-waitlist', methods=['POST'])
+@app.route('/api/join-waitlist', methods=['POST'])
 def join_waitlist():
     data = request.json
     email = data.get('email')

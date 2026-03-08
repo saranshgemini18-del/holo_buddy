@@ -36,7 +36,7 @@ const App = () => {
         setStatus('Ruko bhai, entry ho rahi hai...');
 
         try {
-            const response = await fetch('http://localhost:5000/join-waitlist', {
+            const response = await fetch('/api/join-waitlist', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({ email })
